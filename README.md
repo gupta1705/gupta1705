@@ -48,7 +48,7 @@
 | **[AI Text Flagger](https://github.com/gupta1705/AI-Text-Flagger)** | Detects AI-written text with a fine-tuned DistilRoBERTa plus zero-shot Fast-DetectGPT; **70.23%** on unseen generators vs 54.85% baseline. | PyTorch · Transformers · Gradio |
 | **[SafeBet](https://github.com/gupta1705/SafeBet)** | Pre-trade token risk scanner: reads EVM storage, simulates buy→sell, scans Solidity, outputs one Trust Score. | FastAPI · React · Web3 |
 | **[LCX Website](https://github.com/gupta1705/LCX_Website)** · [live](https://www.lightscameraexperiment.com/) | Production site for TVF's AI creative studio with custom Three.js/GLSL graphics. | Next.js · Three.js · GLSL |
-| **[Evidence-Guided AI Text Detection](https://github.com/gupta1705/Evidence-Guided-AI-Text-Detection)** | Statistical detector feeding evidence into LLM prompts (V0–V4); team lead. | Python · LLM APIs |
+| **[Evidence-Guided AI Text Detection](https://github.com/gupta1705/Evidence-Guided-AI-Text-Detection)** | Statistical detector feeding evidence into five versioned LLM prompts (V0–V4), with robustness tests and a live demo. | Python · LLM APIs |
 | **[Pradhan by Panchayat](https://github.com/gupta1705/Clothing_Line_Website)** · [live](https://gupta1705.github.io/Clothing_Line_Website/) | Storefront for TVF's Panchayat clothing line. | HTML · CSS · JS |
 
 ### 💼 Experience
