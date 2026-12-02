@@ -44,7 +44,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[TVF Universal Lead Engine](https://github.com/gupta1705/Lead_Engine)** | Internal sales platform: finds leads, drafts outreach with GPT-OSS, triages replies with Claude, human approval before send. Used daily at TVF. | FastAPI · PostgreSQL · MCP · Docker |
+| **[TVF Universal Lead Engine](https://github.com/gupta1705/Lead_Engine)** · [live](https://tvf-lead-engine.onrender.com/) | Internal sales platform: finds leads, drafts outreach with GPT-OSS, triages replies with Claude, human approval before send. Used daily at TVF. | FastAPI · PostgreSQL · MCP · Docker |
 | **[AI Text Flagger](https://github.com/gupta1705/AI-Text-Flagger)** | Detects AI-written text with a fine-tuned DistilRoBERTa plus zero-shot Fast-DetectGPT; **70.23%** on unseen generators vs 54.85% baseline. | PyTorch · Transformers · Gradio |
 | **[SafeBet](https://github.com/gupta1705/SafeBet)** | Pre-trade token risk scanner: reads EVM storage, simulates buy→sell, scans Solidity, outputs one Trust Score. | FastAPI · React · Web3 |
 | **[LCX Website](https://github.com/gupta1705/LCX_Website)** · [live](https://www.lightscameraexperiment.com/) | Production site for TVF's AI creative studio with custom Three.js/GLSL graphics. | Next.js · Three.js · GLSL |
